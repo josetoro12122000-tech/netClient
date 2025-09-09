@@ -1,0 +1,21 @@
+{
+  "name": "NetClient",
+  "short_name": "NetClient",
+  "description": "Gestiona a tus clientes de servicio de internet con facilidad.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#F24B4B",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
